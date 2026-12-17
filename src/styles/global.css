@@ -138,3 +138,40 @@ input[type="number"]:focus {
 .footer-version a {
   color: inherit;
 }
+
+/* Aviso de cookies. O texto e o comportamento vêm do lt.js, igual em todos os
+   sites do latam-tools; aqui ele usa o `.card` e o `button` desta página. Os dois
+   botões são iguais porque recusar tem que ser tão visível quanto aceitar. */
+lt-consent::part(box) {
+  padding: var(--space-4);
+  background: var(--bg-elev);
+  border: 1px solid var(--border);
+  border-radius: var(--r-lg);
+  box-shadow: var(--shadow);
+  color: var(--text);
+  font-size: 0.95rem;
+}
+
+lt-consent::part(link) {
+  color: var(--accent);
+  text-decoration: none;
+}
+
+lt-consent::part(link):hover {
+  text-decoration: underline;
+}
+
+lt-consent::part(button) {
+  min-height: 0;
+  padding: var(--space-2) var(--space-4);
+  background: var(--bg-elev-2);
+  border: 1px solid var(--border);
+  border-radius: var(--r-md);
+  color: var(--text);
+  font-weight: 400;
+}
+
+lt-consent::part(button):hover {
+  background: var(--bg-elev);
+  border-color: var(--accent);
+}
