@@ -15,6 +15,7 @@ export function footerHtml(version: string): string {
       <p>Veja mais ferramentas em <a href="https://latam-tools.com.br" target="_blank" rel="noopener noreferrer">latam-tools.com.br</a>.</p>
       <p>Entre no nosso <a href="https://discord.gg/JCXTqqWq9Q" target="_blank" rel="noopener noreferrer">Discord</a>. Projeto open source no <a href="https://github.com/adsonpleal/ragcalc" target="_blank" rel="noopener noreferrer">GitHub</a>.</p>
       <p class="footer-issues">Achou um erro ou tem uma sugestão? <a href="${REPORT_URL}" target="_blank" rel="noopener noreferrer">Reportar um problema</a> · <a href="${TRACK_URL}" target="_blank" rel="noopener noreferrer">Acompanhar os reportes</a></p>
+      <p><a href="https://latam-tools.com.br/privacidade" target="_blank" rel="noopener noreferrer">Privacidade e cookies</a></p>
       <p class="footer-version"><a href="https://github.com/adsonpleal/ragcalc/blob/main/CHANGELOG.md" target="_blank" rel="noopener noreferrer">RagCalc v${escapeHtml(version)}</a></p>
     </footer>
   `;

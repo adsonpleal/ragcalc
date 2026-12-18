@@ -6,6 +6,16 @@ o versionamento é informal enquanto o projeto está pré-1.0. O texto voltado a
 usuário (e a fonte do anúncio automático no Discord após o deploy) fica em
 `src/changelog.ts`.
 
+## [0.3.12] — 2026-12-16
+
+### Adicionado
+
+- **Analytics e aviso de cookies.** As cinco páginas carregam o `lt.js` de
+  `analytics.latam-tools.com.br`, o script compartilhado por todos os sites do
+  latam-tools. Ele pergunta antes: sem o aceite não há cookie nem requisição. O
+  rodapé ganhou o link para a página de privacidade, onde dá para mudar a
+  resposta.
+
 ## [0.3.11] — 2026-11-24
 
 ### Removido
